@@ -1,0 +1,26 @@
+{
+ "canvas": [
+  240,
+  200
+ ],
+ "anchor": [
+  120,
+  196
+ ],
+ "anims": {
+  "idle": 4,
+  "peek": 1,
+  "run": 8,
+  "sit": 5,
+  "think": 1,
+  "scratch": 1,
+  "sleep": 6,
+  "crouch": 2,
+  "air": 2,
+  "squat": 2,
+  "soldier": 9,
+  "walk": 12,
+  "dance": 7,
+  "cheer": 2
+ }
+}
